@@ -14,7 +14,7 @@ type SeoProps = {
 
 /**
  * Builder untuk metadata konsisten di semua halaman.
- * Otomatis append brand suffix + set canonical + OG + Twitter.
+ * Otomatis append brand suffix + set canonical + OG + Twitter + Icons + Manifest.
  */
 export function buildMetadata({
   title,
@@ -38,6 +38,22 @@ export function buildMetadata({
     robots: noIndex
       ? { index: false, follow: false }
       : { index: true, follow: true },
+      
+    // ==========================================
+    // TAMBAHAN: ICONS & MANIFEST
+    // ==========================================
+    manifest: "/site.webmanifest",
+    icons: {
+      icon: [
+        { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+        { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      ],
+      apple: [
+        { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+      ],
+    },
+    // ==========================================
+
     openGraph: {
       type,
       url,
