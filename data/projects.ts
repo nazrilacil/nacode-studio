@@ -66,7 +66,7 @@ export const projects: Project[] = [
       "Mobile-first interface",
       "Sistem navigasi yang jelas",
     ],
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    techStack: ["React Native", "TypeScript", "Tailwind CSS"],
     process: [
       { step: "Riset", description: "Memahami kebutuhan pengguna dan alur belajar." },
       { step: "Wireframe", description: "Menyusun struktur layar utama." },
@@ -180,7 +180,7 @@ export const projects: Project[] = [
       "Desain yang membangun kepercayaan",
       "Responsive di mobile",
     ],
-    techStack: ["Next.js", "Tailwind CSS"],
+    techStack: ["Vue.js", "Nuxt.js", "Tailwind CSS"],
     process: [
       { step: "Brief", description: "Mengumpulkan informasi layanan dan target pelanggan." },
       { step: "Design", description: "Desain yang profesional dan mudah dibaca." },
